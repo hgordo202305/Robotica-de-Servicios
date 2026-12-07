@@ -1,4 +1,4 @@
-# Práctica - Localización Láser Monte Carlo (AMCL)
+# Práctica 6 - Montecarlo Laser Loc (AMCL)
 
 Esta práctica consiste en programar un robot aspirador para que sepa dónde está dentro de una casa usando el mapa, su sensor láser y la odometría (que tiene ruido). Para conseguirlo hemos implementado un filtro de partículas adaptativo (AMCL) junto con un movimiento sencillo para que el robot vaya explorando las habitaciones sin chocarse.
 
@@ -65,4 +65,4 @@ Con este filtro de partículas el robot consigue ubicarse en la casa usando solo
 
 ## Vídeo de la solución
 
-* Vídeo demostrativo de la práctica funcionando
+[Video del funcionamiento](https://youtu.be/V1bwxU9dBeI)
